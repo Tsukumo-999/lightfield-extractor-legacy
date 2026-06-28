@@ -1,0 +1,117 @@
+{
+    "camera": {
+        "serialNumber": "A202110453"
+    },
+    "devices": {
+        "sensor": {
+            "sensorSerial": "0x7096E34F554BDE10"
+        }
+    },
+    "image": {
+        "color": {
+            "applied": {},
+            "ccmRgbToSrgbArray": [
+                3.1115827560424805,
+                -1.9393929243087769,
+                -0.172189861536026,
+                -0.3629055917263031,
+                1.6408803462982178,
+                -0.27797481417655945,
+                0.07896701246500015,
+                -1.1558042764663696,
+                2.0768373012542725
+            ],
+            "gamma": 0.41666001081466675,
+            "whiteBalanceGain": {
+                "b": 1.48046875,
+                "gb": 1,
+                "gr": 1,
+                "r": 1.01171875
+            }
+        },
+        "height": 3280,
+        "limitExposureBias": 0,
+        "modulationExposureBias": -1.1520031690597534,
+        "orientation": 1,
+        "rawDetails": {
+            "mosaic": {
+                "tile": "r,gr:gb,b",
+                "upperLeftPixel": "b"
+            },
+            "pixelFormat": {
+                "black": {
+                    "b": 168,
+                    "gb": 168,
+                    "gr": 168,
+                    "r": 168
+                },
+                "rightShift": 0,
+                "white": {
+                    "b": 4095,
+                    "gb": 4095,
+                    "gr": 4095,
+                    "r": 4095
+                }
+            },
+            "pixelPacking": {
+                "bitsPerPixel": 12,
+                "endianness": "big"
+            }
+        },
+        "representation": "rawPacked",
+        "width": 3280
+    },
+    "modes": {
+        "creative": "tap",
+        "regionOfInterestArray": [
+            {
+                "type": "exposure",
+                "x": 0.2687419056892395,
+                "y": 0.5520866513252258
+            },
+            {
+                "type": "creative",
+                "x": 0.2687419056892395,
+                "y": 0.5520866513252258
+            }
+        ]
+    },
+    "picture": {
+        "accelerationArray": [],
+        "derivationArray": [
+            "sha1-f58530c3902263bfc1d411cac2b965d635fb6287"
+        ],
+        "frameArray": [
+            {
+                "frame": {
+                    "imageRef": "sha1-0360f825e6eed3c7c470fb79a755a54df07fae84",
+                    "metadataRef": "sha1-031d1e1d0e65efcd6ea74c811a0bc170498d8574",
+                    "privateMetadataRef": "sha1-990a1858fe077fa0601df485704fc1d674a5e6b0"
+                },
+                "parameters": {
+                    "vendorContent": {
+                        "com.lytro.tags": {
+                            "darkFrame": false,
+                            "modulationFrame": false
+                        }
+                    }
+                }
+            }
+        ],
+        "viewArray": [
+            {
+                "type": "com.lytro.stars",
+                "vendorContent": {
+                    "starred": true
+                }
+            }
+        ]
+    },
+    "thumbnailArray": [],
+    "type": "lightField",
+    "version": {
+        "major": 1,
+        "minor": 0,
+        "provisionalDate": "2011-08-03"
+    }
+}
